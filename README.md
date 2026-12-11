@@ -1,8 +1,7 @@
 # M87-Astronomical-Image-Analysis
 Astronomical Image processing and Visualization ofM87 using TESS data from NASA SkyView
 
-## Overview
-An astronomical image analysis and visualization project focused on Messier 87 (M87), using TESS data obtained through NASA SkyView.
+## Ove focused on Messier 87 (M87), using TESS data obtained through NASA SkyView.
 
 ## Objectives
 - Visualize the original astronomical image.
